@@ -3,7 +3,7 @@
 
 ## ログイン プロバイダ
 - Google追加
-- GitHub追加
+- GitHub追加（追加時の手順は[こちら](https://blog.katsubemakito.net/firebase/firebase-authentication-github-web1)）
 
 # Cloud Firestore
 **ルール**タブで設定変更
