@@ -2,7 +2,7 @@
 **Sign-in method**タブで設定変更
 
 ## ログイン プロバイダ
-- Google追加
+- Google追加（追加時の手順は[こちら](https://blog.katsubemakito.net/firebase/firebase-authentication-google-web1)）
 - GitHub追加（追加時の手順は[こちら](https://blog.katsubemakito.net/firebase/firebase-authentication-github-web1)）
 
 # Cloud Firestore
